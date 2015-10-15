@@ -14,12 +14,6 @@ An **operand** is an atomic action or a script that describes an action to be ta
 # Operands
 ## Code Fragments
 Code fragments are operands that execute pure Scala code in SubScript context.
-EventhandlingLoop
-      | Threaded
-      | Unsure
-      | Normal
-      | Eventhandling
-      | Tiny
 
 Name               | Syntax       | Meaning
 -------------------|--------------|--------------- 
